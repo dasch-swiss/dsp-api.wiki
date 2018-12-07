@@ -1,0 +1,1 @@
+This wiki is for developing new ideas, and for documents that change often. For the stable Knora documentation, see [Knora documentation](https://docs.knora.org/paradox/index.html).
