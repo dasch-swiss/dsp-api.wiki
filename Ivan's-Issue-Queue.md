@@ -7,8 +7,8 @@ What I'm currently working on, in descending order of priority:
 - [ ] implement monitoring #2 
 
 #### Development
-- [ ] list admin ([#511](/dhlab-basel/Salsah/issues/511)) 
-    - [x] PR [#572](/dhlab-basel/Salsah/issues/572) 
+- [ ] list admin ([#511](/dhlab-basel/Knora/issues/511)) 
+    - [x] PR [#572](/dhlab-basel/Knora/issues/572) 
     - [x] issue: [Salsah#28](/dhlab-basel/Salsah/issues/28)
     - [x] PR https://github.com/dhlab-basel/Salsah/pull/35
 - [ ] Built-in groups #679
