@@ -1,6 +1,5 @@
 # Features to be developed soon
 
-- JWT tokens for authorisation of image views [#520](https://github.com/dhlab-basel/Knora/issues/520)
 - Use text snippets to reduce the size of search results [#913](https://github.com/dhlab-basel/Knora/issues/913)
 - Return search results in CSV format [#919](https://github.com/dhlab-basel/Knora/issues/919)
 - Query version history [#1115](https://github.com/dhlab-basel/Knora/issues/1115)
